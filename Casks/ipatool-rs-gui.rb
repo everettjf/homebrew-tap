@@ -12,7 +12,7 @@ cask "ipatool-rs-gui" do
     regex(/^v?(\d+(?:\.\d+)+)$/i)
     strategy :github_releases do |json, regex|
       json.filter_map do |release|
-        next if release["draft"]
+        next if release["draft"] || release["prerelease"]
 
         version = release["tag_name"][regex, 1]
         next if version.nil?
