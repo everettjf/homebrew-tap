@@ -7,6 +7,21 @@ cask "ipatool-rs-gui" do
   desc "Experimental native App Store and FairPlay desktop in Rust"
   homepage "https://github.com/everettjf/ipatool-rs"
 
+  livecheck do
+    url :url
+    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases do |json, regex|
+      json.filter_map do |release|
+        next if release["draft"]
+
+        version = release["tag_name"][regex, 1]
+        next if version.nil?
+
+        version if release["assets"].any? { |asset| asset["name"] == "ipatool-rs-#{version}-gui-macos-arm64.zip" }
+      end
+    end
+  end
+
   depends_on arch: :arm64
   depends_on macos: :monterey
 
