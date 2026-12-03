@@ -1,6 +1,6 @@
 cask "ipatool-rs-gui" do
-  version "0.3.4"
-  sha256 "aafbe9ba7f24e0145e015c532551c8a447e9edb15cbf5d6958cc35b595d50961"
+  version "0.3.5"
+  sha256 "4693eb20cb2d41482713e715449370adb0fc575dd5912eb888ddc2a331feb3ae"
 
   url "https://github.com/everettjf/ipatool-rs/releases/download/v#{version}/ipatool-rs-#{version}-gui-macos-arm64.zip"
   name "IPATOOL-RS"
