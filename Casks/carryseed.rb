@@ -1,6 +1,6 @@
 cask "carryseed" do
-  version "0.2.1"
-  sha256 "b488235f863e58ade8098e3e14a2a36a15c3f38f43e52c534545e0064c23d8ae"
+  version "0.2.2"
+  sha256 "b3d1a6e0ad9df5e0428b2a1396586d2a2e1b07fa40cc622a35e07d8bfab43569"
 
   url "https://github.com/everettjf/carryseed/releases/download/v#{version}/Carryseed-#{version}-macos.zip"
   name "Carryseed"
