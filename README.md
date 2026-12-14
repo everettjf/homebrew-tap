@@ -20,9 +20,9 @@ emulation. See [carryseed.com](https://carryseed.com/).
 brew install --cask everettjf/tap/carryseed
 ```
 
-The app is Developer ID signed and notarized. It shows iOS from the Carryseed
-service, which runs in Docker and needs a one-time firmware setup: see
-[Getting started](https://carryseed.com/#getting-started).
+The app is Developer ID signed and notarized, and runs iOS in its own Linux VM:
+nothing else needs installing. The first start downloads about 11 GB of firmware
+from Apple.
 
 ## ipatool-rs
 
