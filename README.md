@@ -11,6 +11,19 @@ brew tap microclaw/tap
 brew install tap/microclaw
 ```
 
+## Carryseed
+
+Run the user space of an unmodified iOS on an Apple Silicon Mac, with no CPU
+emulation. See [carryseed.com](https://carryseed.com/).
+
+```sh
+brew install --cask everettjf/tap/carryseed
+```
+
+The app is Developer ID signed and notarized. It shows iOS from the Carryseed
+service, which runs in Docker and needs a one-time firmware setup: see
+[Getting started](https://carryseed.com/#getting-started).
+
 ## ipatool-rs
 
 Experimental Rust App Store and FairPlay tools for Apple Silicon macOS, available
