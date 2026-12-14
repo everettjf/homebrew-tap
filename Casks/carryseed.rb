@@ -1,6 +1,6 @@
 cask "carryseed" do
-  version "0.2.0"
-  sha256 "c6bdd8258591076c4680f084e5896e5077d36e015e404186647884d4c4bdaf8b"
+  version "0.2.1"
+  sha256 "b488235f863e58ade8098e3e14a2a36a15c3f38f43e52c534545e0064c23d8ae"
 
   url "https://github.com/everettjf/carryseed/releases/download/v#{version}/Carryseed-#{version}-macos.zip"
   name "Carryseed"
@@ -8,7 +8,7 @@ cask "carryseed" do
   homepage "https://carryseed.com/"
 
   depends_on arch: :arm64
-  depends_on macos: :ventura
+  depends_on macos: :golden_gate
 
   app "Carryseed.app"
 
