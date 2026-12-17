@@ -11,6 +11,8 @@ cask "carryseed" do
   depends_on macos: :golden_gate
 
   app "Carryseed.app"
+  # The command agents connect through (carryseed mcp).
+  binary "#{appdir}/Carryseed.app/Contents/MacOS/carryseed"
 
   zap trash: [
     "~/Library/Application Support/Carryseed",
